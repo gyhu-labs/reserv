@@ -2,7 +2,7 @@
 # Intel's runtime image carries OpenVINO *and* the Intel GPU userspace (OpenCL /
 # Level-Zero) that the Arc needs; a slim python base fails with libOpenCL missing.
 # Pinned by digest: no :latest, ever.
-FROM openvino/ubuntu24_runtime:2026.4.1@sha256:ef00731944b89db0148ff41bae9ef5f581dc9a1a2de90b1dd9a8ce1af69dc7b5
+FROM openvino/ubuntu24_runtime:2026.5.0@sha256:2c30e8daebc5bec3dd605d028c018ce97c1bdaeb1a9a908c550d7fd7eb859f49
 
 USER root
 ENV PYTHONDONTWRITEBYTECODE=1 \
